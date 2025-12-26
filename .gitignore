@@ -1,0 +1,12 @@
+# don’t track local envs
+.venv/
+
+# don’t publish datasets
+data/
+data/**
+
+# optional: common junk
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
